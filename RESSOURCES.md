@@ -15,3 +15,9 @@ Les licences ci-dessous concernent le code du projet cité, pas automatiquement 
 ## Compatibilité et contenus
 
 La référence RetroArch est un frontend, pas une garantie qu’un cœur adapté à chaque console soit inclus ou légalement redistribuable. Vérifier la licence de chaque cœur, et ne pas télécharger ou partager de BIOS, firmware ou jeu sans droits.
+
+## [MAME](https://github.com/mamedev/mame)
+
+- **Utilité :** cadre d'émulation et de préservation, notamment pour l'arcade; [site officiel](https://www.mamedev.org/) et [versions officielles](https://www.mamedev.org/release.html).
+- **Licence :** GPL version 2 pour le projet dans son ensemble selon le [site MAME](https://www.mamedev.org/); les fichiers individuels peuvent relever d'autres licences compatibles. Vérification le 2026-12-18.
+- **Contenus :** certains jeux sont proposés sur la [page officielle MAME](https://www.mamedev.org/roms/) pour usage non commercial et distribution sur ce site uniquement. Ils ne sont pas inclus ici et ne sont pas nécessairement open source.

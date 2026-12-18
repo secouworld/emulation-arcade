@@ -7,6 +7,11 @@
 ## Description
 Ressources et outils de gestion pour les systèmes d’arcade.
 
+## Ressources disponibles
+
+- [Guide MAME](docs/DEMARRER.md) : installation officielle, limites et contenus proposés par leurs ayants droit.
+- [Ressources et licences](RESSOURCES.md) : MAME, RetroArch et conditions distinctes des jeux.
+
 ## Domaines / Métiers / Consoles concernés
 - MAME et bornes d’arcade
 
@@ -20,7 +25,7 @@ Ressources et outils de gestion pour les systèmes d’arcade.
 - `assets/` : emplacement de ressources (Autre)
 
 ## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
+Guide et références disponibles; inventaire et configuration automatiques restent prévus.
 
 ## Classement et suivi
 
@@ -42,5 +47,5 @@ Ressources et outils de gestion pour les systèmes d’arcade.
 
 ## Statut
 
-Squelette de démarrage uniquement; les fonctionnalités listées sont prévues et ne sont pas déclarées comme implémentées.
+Les outils d'inventaire et de configuration automatiques restent prévus.
 Suivi central : https://github.com/secouworld/github-sync/blob/main/GITHUB_PROJECTS_SYNC.md
