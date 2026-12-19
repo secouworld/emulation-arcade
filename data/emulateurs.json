@@ -26,5 +26,19 @@
       "macOS"
     ],
     "systemes": "Bornes d'arcade, ordinateurs et consoles historiques"
+  },
+  {
+    "slug": "supermodel",
+    "nom": "Supermodel",
+    "famille": "Arcade",
+    "site": "https://www.supermodel3.com/",
+    "depot": "https://www.supermodel3.com/",
+    "licence": "GPL-3.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Sega Model 3"
   }
 ]
